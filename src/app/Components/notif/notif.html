@@ -1,0 +1,17 @@
+<section class="card" id="notifications">
+  <div class="icon">🔔</div>
+
+  <div>
+    <h2>Zone de notifications</h2>
+
+    <button type="button" (click)="afficherNotifications = !afficherNotifications">
+      {{ afficherNotifications ? 'Masquer' : 'Afficher' }} les notifications
+    </button>
+
+    @if (afficherNotifications) {
+      <p>Vous avez 2 nouvelles notifications.</p>
+      <p class="notification">Une nouvelle conférence est disponible.</p>
+      <p class="notification">Sami vous a envoyé une invitation.</p>
+    }
+  </div>
+</section>
