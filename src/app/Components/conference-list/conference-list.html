@@ -35,7 +35,8 @@
             'btn-low': placesRestantes(elt) > 0 && placesRestantes(elt) < 10,
             'btn-full': placesRestantes(elt) === 0
           }"
-          [disabled]="placesRestantes(elt) === 0">
+          [disabled]="placesRestantes(elt) === 0"
+          (click)="inscrire(elt)">
           S'inscrire
         </button>
       </article>
@@ -50,5 +51,8 @@
    
   </div>
 
-  <app-conference-detail [conference]="conferenceSelectionnee"></app-conference-detail>
+  <app-conference-detail
+    [conference]="conferenceSelectionnee"
+    (inscrire)="inscrire($event)">
+  </app-conference-detail>
 </section>

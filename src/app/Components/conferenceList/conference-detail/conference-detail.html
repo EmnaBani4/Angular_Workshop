@@ -9,7 +9,11 @@
       <p><strong>Lieu :</strong> {{ conf.place }}</p>
       <p><strong>Date :</strong> {{ conf.date | date:'yyyy-MM-dd' }}</p>
       <p><strong>Places disponibles :</strong> {{ placesDisponibles(conf) }}</p>
-      <button class="detail-btn" type="button" [disabled]="placesDisponibles(conf) === 0">
+      <button
+        class="detail-btn"
+        type="button"
+        [disabled]="placesDisponibles(conf) === 0"
+        (click)="demanderInscription()">
         S'inscrire
       </button>
     </div>
