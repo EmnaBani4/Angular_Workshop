@@ -1,0 +1,116 @@
+    .conf-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.conf-header h2 {
+  margin: 0;
+}
+
+.hint {
+  margin: 6px 0 0;
+  color: #6b7280;
+}
+
+.search {
+  width: 100%;
+  max-width: 540px;
+  padding: 14px 18px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  margin-bottom: 18px;
+}
+
+.search:focus {
+  outline: none;
+  border-color: #0f766e;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.conf-card {
+  background: #fff;
+  border: 2px solid #d5e2ee;
+  border-radius: 14px;
+  padding: 22px 24px 20px;
+  box-shadow: 0 6px 16px rgba(23, 59, 103, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  cursor: pointer;
+}
+
+.conf-card.selected {
+  border-color: #64748b;
+  box-shadow: 0 0 0 1px #64748b, 0 8px 22px rgba(30, 58, 95, 0.16);
+}
+
+.conf-card h3 {
+  margin: 0 0 18px;
+  color: #1a3a6b;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+}
+
+.conf-card p {
+  margin: 0 0 10px;
+  color: #1a1a1a;
+  font-size: 1.02rem;
+  line-height: 1.35;
+}
+
+.conf-card p strong {
+  font-weight: 700;
+}
+
+.conf-card p:last-of-type {
+  margin-bottom: 18px;
+}
+
+.details {
+  color: #475569;
+  font-style: italic;
+}
+
+.empty {
+  color: #b91c1c;
+  font-style: italic;
+}
+
+/* Bouton d'inscription : 3 états gérés via ngClass */
+.btn {
+  margin-top: auto;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+}
+
+.btn-available {
+  background: #1f9d45;
+}
+
+.btn-low {
+  background: #e8881a;
+}
+
+.btn-full,
+.btn-full:disabled {
+  background: #e03a3a;
+  opacity: 1;
+  cursor: not-allowed;
+}

@@ -9,9 +9,10 @@
     </button>
 
     @if (afficherNotifications) {
-      <p>Vous avez 2 nouvelles notifications.</p>
-      <p class="notification">Une nouvelle conférence est disponible.</p>
-      <p class="notification">Sami vous a envoyé une invitation.</p>
+      <p>Vous avez  {{notifList().length}} nouvelles notifications.</p>
+      @for (elt of notifList(); track elt){
+      <p class="notification">{{elt.msg}}</p> 
+      }
     }
   </div>
 </section>

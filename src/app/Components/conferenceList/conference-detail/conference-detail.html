@@ -1,0 +1,17 @@
+@if (conference(); as conf) {
+  <article class="detail-card">
+    <div class="detail-icon" aria-hidden="true">🎤</div>
+    <div class="detail-content">
+      <h2>Détail de la conférence</h2>
+      <p class="badge">Conférence sélectionnée depuis la liste.</p>
+      <p><strong>Titre :</strong> {{ conf.title }}</p>
+      <p><strong>Description :</strong> {{ conf.description }}</p>
+      <p><strong>Lieu :</strong> {{ conf.place }}</p>
+      <p><strong>Date :</strong> {{ conf.date | date:'yyyy-MM-dd' }}</p>
+      <p><strong>Places disponibles :</strong> {{ placesDisponibles(conf) }}</p>
+      <button class="detail-btn" type="button" [disabled]="placesDisponibles(conf) === 0">
+        S'inscrire
+      </button>
+    </div>
+  </article>
+}
